@@ -1,12 +1,16 @@
-# Hi, I'm Mayank
+### Hi, I'm Mayank 👋
 
-I'm a software engineer at Sprinklr. In my own time I build open source developer tools, mostly with TypeScript, React and Python.
+I'm a Lead Product Engineer at Sprinklr in Gurugram, working across React frontends and Java backends. Outside work I fly FPV and build open-source tools for drones.
 
-## Projects
+**Building now**
+- 🛠️ [Blackbox Doctor](https://github.com/mayank992/blackbox-doctor): drop in a Betaflight blackbox log and get plain-language fixes for noise, bounce, prop wash and motor problems. Runs in the browser, nothing to install.
 
-- **[ai-toolkit](https://github.com/mayank992/ai-toolkit)**: a Claude Code plugin that learns from your corrections, shows every rule Claude follows in a project, and moves your setup between machines.
-- **[package-alerts](https://github.com/mayank992/package-alerts)**: checks that every package a Yarn project installs is still available, and that your private package names haven't been claimed on the public npm registry.
-- **[image-src-intercept](https://github.com/mayank992/image-src-intercept)**: an experiment in rewriting image URLs in the browser without touching components.
-- **[Multi-Line-Text-Selection](https://github.com/mayank992/Multi-Line-Text-Selection)**: a Chrome extension for selecting and copying several pieces of text at once.
+**Learning**
+- Drone autonomy: PX4, simulation, obstacle avoidance
+- Edge AI and computer vision on small companion computers
 
-Bug reports and ideas are welcome: open an issue on any of these repos.
+**Tech I use**
+TypeScript · React · Java · Node · C++
+
+**Say hi**
+Open an issue on any of my repos, or find me on the FPV forums.
